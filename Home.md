@@ -1,0 +1,3 @@
+
+**GasAppNG** is a revolutionary SaaS platform designed to transform the gas industry in Nigeria. With a focus on improving the experience of end users, GasAppNG provides a comprehensive solution for ordering gas, tracking deliveries, detecting leaks, and processing payments. By leveraging the latest technology and best practices, GasAppNG aims to streamline the gas delivery process, increase efficiency, and enhance safety. Whether you're a homeowner, business owner, or gas distributor, GasAppNG offers an intuitive, easy-to-use platform that makes gas delivery and management more convenient and reliable than ever before.
+
